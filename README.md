@@ -13,7 +13,6 @@ Ce projet implémente un **pricer d'options trinomial en C#** avec gestion des d
 
 ### Prérequis
 - **.NET 9.0** ou version supérieure
-- Système compatible : Windows, macOS, Linux
 
 ### Vérification de .NET
 ```bash
@@ -24,7 +23,7 @@ dotnet --version
 
 1. **Naviguez vers le dossier du projet :**
 ```bash
-cd Csharp_Core
+cd CSharp-Pricer-Verdelhan-LeNet
 ```
 
 2. **Compilation :**
@@ -37,11 +36,6 @@ dotnet build
 dotnet run
 ```
 
-4. **Exécution (version démonstration propre) :**
-```bash
-dotnet run --project TesterPricer.cs
-```
-
 ---
 
 
@@ -50,7 +44,7 @@ dotnet run --project TesterPricer.cs
 ### Structure du Projet
 
 ```
-Csharp_Core/
+CSharp-Pricer-Verdelhan-LeNet/
 ├── Core/                    # Classes principales du pricer
 │   ├── Market.cs           # Paramètres de marché
 │   ├── Option.cs           # Définition d'option
@@ -139,4 +133,3 @@ Pour modifier les paramètres :
 ---
 
 *Projet réalisé dans le cadre du cours M2 272 - Dauphine*
-```
