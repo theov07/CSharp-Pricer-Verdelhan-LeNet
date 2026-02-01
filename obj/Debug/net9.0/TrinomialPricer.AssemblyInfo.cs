@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrinomialPricer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5c19392c05a9a5ce9ae897b7969e59924e0bb57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85e26c22f1140d9456a08ab2b7f553fd0a3a9521")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrinomialPricer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrinomialPricer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

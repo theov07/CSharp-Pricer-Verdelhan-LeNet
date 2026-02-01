@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/VBA/Pricer-M2-272-Verdelhan-LeNet/Core/Csharp_Core/TrinomialPricer.csproj",
+      "projectUniqueName": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/CSharp-Pricer-Verdelhan-LeNet/TrinomialPricer.csproj",
       "projectName": "TrinomialPricer",
-      "projectPath": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/VBA/Pricer-M2-272-Verdelhan-LeNet/Core/Csharp_Core/TrinomialPricer.csproj",
+      "projectPath": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/CSharp-Pricer-Verdelhan-LeNet/TrinomialPricer.csproj",
       "packagesPath": "/Users/theoverdelhan/.nuget/packages/",
-      "outputPath": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/VBA/Pricer-M2-272-Verdelhan-LeNet/Core/Csharp_Core/obj/",
+      "outputPath": "/Users/theoverdelhan/Documents/EDUCATION/M2 272 Dauphine/COURS/CSharp-Pricer-Verdelhan-LeNet/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/theoverdelhan/.nuget/NuGet/NuGet.Config"
