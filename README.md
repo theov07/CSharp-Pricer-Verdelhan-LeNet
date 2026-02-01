@@ -45,8 +45,8 @@ This project was developed as part of the M2 272 Quantitative Finance course at 
 ### Quick Start
 ```bash
 # Clone the repository
-git clone https://github.com/theov07/CSharp-Pricer-Verdelhan-LeNet.git
-cd CSharp-Pricer-Verdelhan-LeNet
+git clone https://github.com/theov07/Trinomial_Option_Pricer_CSharp.git
+cd Trinomial_Option_Pricer_CSharp
 
 # Build
 dotnet build
